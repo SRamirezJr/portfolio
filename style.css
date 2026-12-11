@@ -1,6 +1,6 @@
 body {
       font-family: Arial, sans-serif;
-      background-color: #EDBC9A;
+      background-color: #ffe6e8;
       text-align: center;
       margin: 0;
       padding: 0;
@@ -18,14 +18,14 @@ body {
 
 /* default navigation */
     nav button {
-      background-color: #979399;
-      color: white;
+      background-color: #f2ccc3;
+      color: black;
       border: 0;
       padding: 12px 20px;
       cursor: pointer;
       font-size: 16px;
       transition: all .1s linear;
-      box-shadow: 0 5px 0 #006599;
+      box-shadow: 0 5px 0 #e78f8e;
       cursor: pointer;
       font: inherit;
       margin: 0;
@@ -34,12 +34,12 @@ body {
     }
 
     nav button:hover {
-      background-color: #D19AED;
+      background-color: #f48498;
     }
 
     nav button.active {
-      background-color: #9AE8ED;
-      box-shadow: 0 2px 0 #006599;
+      background-color: #acd8aa;
+      box-shadow: 0 2px 0 #e78f8e;
       transform: translateY(3px);
     }
 
